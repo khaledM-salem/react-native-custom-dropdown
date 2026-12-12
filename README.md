@@ -1,4 +1,3 @@
-```markdown
 # React Native Custom Dropdown
 
 React Native Custom Dropdown is a versatile component that allows you to create customized dropdown menus in your React Native applications.
@@ -31,21 +30,18 @@ To use the Dropdown component in your React Native application, follow these ste
      top={40}
      left={10}
      zIndex={2}
-     style={{
-       backgroundColor: 'white',
-       padding: 10,
-     }}
+     backgroundColor="white"
    />
    ```
 
-   - `data`: An array of unique categories or items.
+   - `data`: A `Set<string>` of unique categories or items.
    - `isDropdownOpen`: A boolean indicating whether the dropdown should be open.
    - `handleDataChange`: A callback function to handle changes when an item is selected.
    - `top`: Custom top style for the dropdown.
    - `left`: Custom left style for the dropdown.
    - `right`: Custom right style for the dropdown.
    - `zIndex`: Custom zIndex style for the dropdown.
-   - `style`: Accepts additional custom styles for the dropdown (e.g., `backgroundColor`, `padding`).
+   - `backgroundColor`: Background color of the dropdown list.
 
 3. Customize the appearance and behavior of the dropdown according to your application's needs.
 
@@ -77,7 +73,7 @@ const App = () => {
       <Dropdown
         data={uniqueCategories}
         isDropdownOpen={isDropdownOpen}
-        handleCategoryChange={handleCategoryChange}
+        handleDataChange={handleCategoryChange}
         top={40}
         left={10}
         zIndex={2}
@@ -101,9 +97,9 @@ export default App;
 
 ## Props
 
-### `data` (Array)
+### `data` (Set<string>)
 
-An array of unique categories or items to display in the dropdown.
+A `Set` of unique categories or items to display in the dropdown.
 
 ### `isDropdownOpen` (Boolean)
 
@@ -139,5 +135,3 @@ Custom backgroundColor style for the dropdown.
 
 This project is licensed under the ISC License - see the [LICENSE](LICENSE) file for details.
 
-![Coverage](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.total.percentage&url=https%3A%2F%2Fraw.githubusercontent.com%2FkhaledM-salem%2Freact-native-custom-dropdown%2Fmain%2Fcoverage%2Fcoverage-final.json)
-```
