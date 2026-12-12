@@ -6,6 +6,10 @@
 #
 .jest/
 
+# test coverage
+#
+coverage/
+
 # node.js
 #
 node_modules/
